@@ -60,23 +60,23 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160270.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160270.jpg?_wi=1",
           imageAlt: "it infrastructure server room",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/system-administrator-monitoring-server-room-doing-checkup_482257-112977.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/system-administrator-monitoring-server-room-doing-checkup_482257-112977.jpg?_wi=1",
           imageAlt: "ecommerce cloud processing",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/back-shot-streamer-man-playing-powerful-computer-shooter-video-game-tournament-talking-with-multiple-players-into-headphones_482257-559.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/back-shot-streamer-man-playing-powerful-computer-shooter-video-game-tournament-talking-with-multiple-players-into-headphones_482257-559.jpg?_wi=1",
           imageAlt: "system integration concept",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-glowing-red-shield-with-lightning-bolt-icon-cybersecurity-protection_84443-91345.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-glowing-red-shield-with-lightning-bolt-icon-cybersecurity-protection_84443-91345.jpg?_wi=1",
           imageAlt: "cybersecurity systems protection",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/empty-office-workplace-with-table-chair-locker_1170-1956.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/empty-office-workplace-with-table-chair-locker_1170-1956.jpg?_wi=1",
           imageAlt: "modern corporate office interior",
         },
         {
@@ -214,7 +214,7 @@ export default function LandingPage() {
           button: {
             text: "Select Pro",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160270.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160270.jpg?_wi=2",
           imageAlt: "abstract technology background concept",
         },
         {
@@ -230,7 +230,7 @@ export default function LandingPage() {
           button: {
             text: "Contact Sales",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/system-administrator-monitoring-server-room-doing-checkup_482257-112977.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/system-administrator-monitoring-server-room-doing-checkup_482257-112977.jpg?_wi=2",
           imageAlt: "abstract technology background concept",
         },
       ]}
@@ -252,7 +252,7 @@ export default function LandingPage() {
           quote: "Invigorate Systems transformed our entire cloud infrastructure within weeks.",
           tag: "Cloud",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-happy-cute-africanamerican-girl-smiling-pleased-showing-thumbsup-approval-lik_1258-149049.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160270.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-network-background-connecting-dots-technology-design_53876-160270.jpg?_wi=3",
           imageAlt: "business client headshot professional",
         },
         {
@@ -263,7 +263,7 @@ export default function LandingPage() {
           quote: "Seamless integration, professional team. Highly recommend them.",
           tag: "Services",
           avatarSrc: "http://img.b2bpic.net/free-photo/businessman-celebrating-his-success-after-presenting-project-proposal-his-multiethnic-partners_181624-33367.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/system-administrator-monitoring-server-room-doing-checkup_482257-112977.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/system-administrator-monitoring-server-room-doing-checkup_482257-112977.jpg?_wi=3",
           imageAlt: "business client headshot professional",
         },
         {
@@ -274,7 +274,7 @@ export default function LandingPage() {
           quote: "Our infrastructure is now 3x more robust than ever.",
           tag: "Ops",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-attractive-emotional-girl-business-style-clothes-plain-white-background-office-audience_78826-2259.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/back-shot-streamer-man-playing-powerful-computer-shooter-video-game-tournament-talking-with-multiple-players-into-headphones_482257-559.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/back-shot-streamer-man-playing-powerful-computer-shooter-video-game-tournament-talking-with-multiple-players-into-headphones_482257-559.jpg?_wi=2",
           imageAlt: "business client headshot professional",
         },
         {
@@ -285,7 +285,7 @@ export default function LandingPage() {
           quote: "Professional support team that understands complex requirements.",
           tag: "Support",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-beautiful-cheerful-businesswoman-drinking-coffee-smiling-workplace-office_176420-6974.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-glowing-red-shield-with-lightning-bolt-icon-cybersecurity-protection_84443-91345.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-glowing-red-shield-with-lightning-bolt-icon-cybersecurity-protection_84443-91345.jpg?_wi=2",
           imageAlt: "business client headshot professional",
         },
         {
@@ -296,7 +296,7 @@ export default function LandingPage() {
           quote: "Best system integration partner we've had in 10 years.",
           tag: "Infrastructure",
           avatarSrc: "http://img.b2bpic.net/free-photo/businessman-shows-his-finger-up_329181-9112.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/empty-office-workplace-with-table-chair-locker_1170-1956.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/empty-office-workplace-with-table-chair-locker_1170-1956.jpg?_wi=2",
           imageAlt: "business client headshot professional",
         },
       ]}
